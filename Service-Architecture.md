@@ -9,7 +9,7 @@
 - Development Language
   : TypeScript
 - Framework
-  : React.js & 
+  : Vue.js & 
 
 ---
 ### # Backend
