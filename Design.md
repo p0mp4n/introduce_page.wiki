@@ -1,3 +1,6 @@
+https://www.canva.com/p/templates/EAFXO4mZZ9I-beige-editorial-about-us-your-story/
+https://www.canva.com/p/templates/EAFsqpCt1Dg-cream-minimalist-about-me-work-together-instagram-story/
+
 # Colors_1
 - #edebdf
 - #b3b4af
