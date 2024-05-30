@@ -10,6 +10,8 @@
   : TypeScript
 - Framework
   : Vue.js & 
+- design library
+  : motion one
 
 ---
 ### # Backend
